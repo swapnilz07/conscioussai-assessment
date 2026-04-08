@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "text": "Analyze market data",
+    "status": "completed",
+    "progress": 100
+  },
+  {
+    "id": 2,
+    "text": "Generate weekly report",
+    "status": "in_progress",
+    "progress": 65
+  },
+  {
+    "id": 3,
+    "text": "Optimize inference pipeline",
+    "status": "failed",
+    "progress": 30,
+    "failureReason": "CUDA out of memory"
+  },
+  {
+    "id": 4,
+    "text": "Update AI model weights",
+    "status": "pending",
+    "progress": 0
+  },
+  {
+    "id": 5,
+    "text": "Scan security logs",
+    "status": "in_progress",
+    "progress": 45
+  },
+  {
+    "id": 6,
+    "text": "Compress knowledge graph",
+    "status": "failed",
+    "progress": 80,
+    "failureReason": "Disk quota exceeded"
+  }
+]
